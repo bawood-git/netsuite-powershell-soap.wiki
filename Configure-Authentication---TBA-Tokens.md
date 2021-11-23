@@ -3,18 +3,18 @@ Not to be mistaken for OAuth 2.0 - NetSuite has multiple options for authenticat
 # Requirements
 This is the correct order to get the account info set and meshing:
  
-* Create Employee Role: Setup -> Users/Roles -> Manage Roles
+### Create Employee Role: _Setup > Users/Roles > Manage Roles_
   * Ensure has Webservice access
 
-* Create Employee Record: Setup -> Users/Roles -> Manage Users
+### Create Employee Record: _Setup > Users/Roles > Manage Users_
   * Give Access
   * Concurrent Web Services User - Not required, but handy
 
-* Create Access Tokens: Setup -> Users/Roles -> Access Tokens
+### Create Access Tokens: _Setup > Users/Roles > Access Tokens_
   * Link created employee and role 
   * STORE SECRETS IN A VAULT
 
-* Create Integration Account Setup: -> Integrations -> Manage Integrations 
+### Create Integration Account: _Setup > Integrations > Manage Integrations_ 
   * Enable Token-Based Authentication
   * STORE SECRETS IN A VAULT
 
